@@ -1,0 +1,9 @@
+{
+  "name": "daiana-lista-espera",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page de lista de espera — Viaje Mais, Gaste Menos",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
